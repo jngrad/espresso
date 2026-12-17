@@ -9,7 +9,6 @@ permissions:
 
 jobs:
   macos:
-    if: ${{ github.repository == 'espressomd/espresso' }}
     runs-on: xcode-27
     steps:
       - name: Checkout
@@ -102,7 +101,6 @@ jobs:
 
   ubuntu:
     runs-on: ubuntu-26.04
-    if: ${{ github.repository == 'espressomd/espresso' }}
     container:
       image: ghcr.io/espressomd/docker/ubuntu-wo-dependencies:d5ac9f0a0e44f3ade96f58672b311147851855d3-base-layer
       credentials:
@@ -146,7 +144,6 @@ jobs:
 
   fedora:
     runs-on: ubuntu-26.04
-    if: ${{ github.repository == 'espressomd/espresso' }}
     container:
       image: ghcr.io/espressomd/docker/fedora:d5ac9f0a0e44f3ade96f58672b311147851855d3-base-layer
       credentials:
