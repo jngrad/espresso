@@ -26,7 +26,7 @@
 #include <walberla_bridge/electrokinetics/reactions/EKReactant.hpp>
 #include <walberla_bridge/electrokinetics/reactions/EKReactionBase.hpp>
 
-#include <blockforest/StructuredBlockForest.h>
+#include <walberla/blockforest/StructuredBlockForest.h>
 #include <waLBerlaDefinitions.h>
 
 namespace walberla {

@@ -19,10 +19,10 @@
 
 #pragma once
 
-#include <blockforest/StructuredBlockForest.h>
-#include <core/DataTypes.h>
-#include <core/cell/Cell.h>
-#include <domain_decomposition/IBlock.h>
+#include <walberla/blockforest/StructuredBlockForest.h>
+#include <walberla/core/DataTypes.h>
+#include <walberla/core/cell/Cell.h>
+#include <walberla/domain_decomposition/IBlock.h>
 #include <utils/Vector.hpp>
 #include <utils/index.hpp>
 
